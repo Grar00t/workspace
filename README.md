@@ -10,6 +10,6 @@ make clean && make all
 ## Run Desktop UI
 ```bash
 export MODEL_CHAT_URL="http://127.0.0"
-export MODEL_CHAT="niyah-tool-router-q4km.gguf"
+export MODEL_CHAT="local-model.gguf"
 ./notebook_app --desktop 8787
 ```
