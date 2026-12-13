@@ -1,0 +1,6 @@
+notebook_app
+backend
+crowler
+*.exe
+out/*
+!out/.gitkeep
